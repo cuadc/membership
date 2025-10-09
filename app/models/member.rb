@@ -165,9 +165,16 @@ class Member < ApplicationRecord
       self.ucam_lookup_record = ulr
       result = ucam_student?
       if result.nil?
-        errors.add(:crsid, "couldn't be found in University Lookup")
+        errors.add(:crsid, "is not a valid CRSid")
+        return
       elsif !result
-        errors.add(:crsid, "does not appear to belong to a student, according to University Lookup")
+        errors.add(:crsid, "is not a student - only students may apply for membership")
+        return
+      end
+    end
+    if primary_email.present? && primary_email.ends_with?("cam.ac.uk")
+      if crsid.blank?
+        errors.add(:base, "CRSid must be present for University members")
       end
     end
   end
