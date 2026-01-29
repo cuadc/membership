@@ -2,8 +2,7 @@ class ApplicationMailer < ActionMailer::Base
   after_action :log_mail
   layout 'mailer'
   default(
-    from: 'noreply@membership.cuadc.org',
-    'Auto-Submitted' => 'auto-generated'
+    from: 'noreply@membership.cuadc.org'
   )
 
   def overridable_to(addr)
