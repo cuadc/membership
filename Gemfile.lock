@@ -152,6 +152,7 @@ GEM
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
     ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
     globalid (1.5.0)
       activesupport (>= 6.1)
     gyoku (1.4.0)
@@ -236,6 +237,8 @@ GEM
     nio4r (2.7.5)
     nkf (0.3.0)
     nokogiri (1.19.7-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     nori (2.9.1)
       bigdecimal
@@ -359,7 +362,8 @@ GEM
       nokogiri (>= 1.8.1)
       nori (~> 2.7)
       wasabi (>= 5.1.0, < 6)
-    secure_headers (6.7.0)
+    secure_headers (7.3.0)
+      cgi (>= 0.1)
     securerandom (0.4.1)
     selenium-webdriver (4.1.0)
       childprocess (>= 0.5, < 5.0)
@@ -411,6 +415,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-27
+  x86_64-linux
 
 DEPENDENCIES
   annotate
@@ -438,7 +443,7 @@ DEPENDENCIES
   recaptcha (~> 5.19)
   sassc-rails
   savon (~> 2.14)
-  secure_headers (~> 6.5)
+  secure_headers (~> 7.3)
   selenium-webdriver
   sprockets-rails
   strip_attributes (~> 1.14)
