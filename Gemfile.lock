@@ -152,6 +152,7 @@ GEM
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
     ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
     globalid (1.5.0)
       activesupport (>= 6.1)
     gyoku (1.4.0)
@@ -237,6 +238,8 @@ GEM
     nkf (0.3.0)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
+      racc (~> 1.4)
     nori (2.9.1)
       bigdecimal
       stringio
@@ -265,7 +268,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.1.0)
     public_suffix (7.1.0)
-    puma (6.6.1)
+    puma (7.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -411,6 +414,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-27
+  x86_64-linux
 
 DEPENDENCIES
   annotate
@@ -431,7 +435,7 @@ DEPENDENCIES
   omniauth-ucam-raven!
   paper_trail (~> 15.0)
   paper_trail-association_tracking (~> 2.2)
-  puma (~> 6.6)
+  puma (~> 7.2)
   rails (~> 7.2.1)
   rails_admin (~> 3.3)
   rails_admin_history_rollback (~> 1.0)
