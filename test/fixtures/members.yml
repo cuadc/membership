@@ -1,0 +1,71 @@
+# Members reference types and institutions by ID because those fixtures use
+# explicit IDs (the application relies on specific values).
+alice:
+  name: Alice Adams
+  crsid: aa101
+  primary_email: aa101@cam.ac.uk
+  secondary_email: alice@example.com
+  institution_id: 2
+  graduation_year: <%= Date.today.year + 2 %>
+  mtype_id: 1
+  camdram_id: 101
+  uuid: 11111111-1111-4111-8111-111111111111
+
+bob:
+  name: Bob Brown
+  crsid: bb202
+  primary_email: bb202@cam.ac.uk
+  institution_id: 3
+  graduation_year: 2015
+  mtype_id: 2
+  camdram_id: 102
+  uuid: 22222222-2222-4222-8222-222222222222
+
+carol:
+  name: Carol Clark
+  primary_email: carol@example.org
+  institution_id: 1
+  graduation_year: 1990
+  mtype_id: 4
+  uuid: 33333333-3333-4333-8333-333333333333
+
+dave:
+  name: Dave Davies
+  crsid: dd303
+  primary_email: dd303@cam.ac.uk
+  secondary_email: dave@example.net
+  institution_id: 2
+  graduation_year: <%= Date.today.year %>
+  mtype_id: 1
+  needs_card: true
+  uuid: 44444444-4444-4444-8444-444444444444
+
+erin:
+  name: Erin Evans
+  crsid: ee404
+  primary_email: ee404@cam.ac.uk
+  secondary_email: erin@example.com
+  institution_id: 3
+  graduation_year: <%= Date.today.year + 3 %>
+  mtype_id: 999
+  uuid: 55555555-5555-4555-8555-555555555555
+
+frank:
+  name: Frank Fisher
+  primary_email: ff505@cam.ac.uk
+  secondary_email: frank@example.com
+  institution_id: 2
+  graduation_year: <%= Date.today.year + 1 %>
+  mtype_id: 998
+  uuid: 66666666-6666-4666-8666-666666666666
+
+george:
+  name: George Green
+  crsid: gg606
+  primary_email: gg606@cam.ac.uk
+  institution_id: 2
+  graduation_year: <%= Date.today.year + 1 %>
+  mtype_id: 1
+  needs_card: true
+  inhibited: true
+  uuid: 77777777-7777-4777-8777-777777777777

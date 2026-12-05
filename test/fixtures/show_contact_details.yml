@@ -1,0 +1,11 @@
+_fixture:
+  model_class: ShowContactDetails
+
+
+hamlet_producer:
+  camdram_id: 5001
+  email: producer@example.com
+
+hamlet_director:
+  camdram_id: 5001
+  email: director@example.com

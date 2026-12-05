@@ -1,0 +1,14 @@
+sysop:
+  provider: ucam-raven
+  uid: sys001
+  user: sysop
+
+secretary:
+  provider: ucam-raven
+  uid: sec001
+  user: secretary
+
+inactive:
+  provider: ucam-raven
+  uid: ina001
+  user: inactive

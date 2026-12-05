@@ -1,0 +1,27 @@
+erin_payment:
+  cid: "C1001"
+  name: Erin Evans
+  email: ee404@cam.ac.uk
+  mtype: Ordinary Membership
+  first: true
+  purchased: <%= 3.days.ago.to_fs(:db) %>
+  starts: <%= 3.days.ago.to_fs(:db) %>
+
+stale_payment:
+  cid: "C1002"
+  name: Old Purchaser
+  email: old@example.com
+  mtype: Ordinary Membership
+  first: true
+  purchased: <%= 90.days.ago.to_fs(:db) %>
+  starts: <%= 90.days.ago.to_fs(:db) %>
+
+alice_payment:
+  cid: "C1003"
+  name: Alice Adams
+  email: aa101@cam.ac.uk
+  mtype: Ordinary Membership
+  first: true
+  purchased: <%= 1.year.ago.to_fs(:db) %>
+  starts: <%= 1.year.ago.to_fs(:db) %>
+  member: alice

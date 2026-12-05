@@ -1,0 +1,11 @@
+frank_primary:
+  email: ff505@cam.ac.uk
+  uuid: aaaaaaaa-0000-4000-8000-000000000001
+  verified: false
+  member: frank
+
+frank_secondary:
+  email: frank@example.com
+  uuid: aaaaaaaa-0000-4000-8000-000000000002
+  verified: false
+  member: frank

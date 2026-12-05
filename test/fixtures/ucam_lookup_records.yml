@@ -1,0 +1,11 @@
+alice:
+  member: alice
+  data: '{"cancelled":false,"student":true,"staff":false,"displayName":"Alice Adams","groups":[{"name":"cam-sis-ug"}],"attributes":[{"scheme":"jdCollege","value":"TRIN"}]}'
+
+bob:
+  member: bob
+  data: '{"cancelled":true,"student":false,"staff":false,"displayName":"Bob Brown","groups":[],"attributes":[]}'
+
+erin:
+  member: erin
+  data: '{"cancelled":false,"student":true,"staff":false,"displayName":"Erin Evans","groups":[{"name":"cam-sis-pg"}],"attributes":[]}'

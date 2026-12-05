@@ -1,0 +1,17 @@
+sysop:
+  name: Sam Sysop
+  email: sysop@example.com
+  sysop: true
+  active: true
+
+secretary:
+  name: Sally Secretary
+  email: secretary@example.com
+  sysop: false
+  active: true
+
+inactive:
+  name: Ian Inactive
+  email: inactive@example.com
+  sysop: false
+  active: false

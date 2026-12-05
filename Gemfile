@@ -103,6 +103,10 @@ group :development do
 end
 
 group :test do
+  # Rails 7.2's test runner is incompatible with Minitest 6 (which also no
+  # longer bundles Minitest::Mock). Remove this pin after upgrading Rails.
+  gem "minitest", "~> 5.27"
+
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"

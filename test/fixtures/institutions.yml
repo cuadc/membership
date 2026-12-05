@@ -1,0 +1,16 @@
+# IDs 1, 34 and 35 are not offered on the public signup form.
+unknown:
+  id: 1
+  name: Unknown
+
+trinity:
+  id: 2
+  name: Trinity College
+
+kings:
+  id: 3
+  name: King's College
+
+hidden:
+  id: 34
+  name: Hidden Institution

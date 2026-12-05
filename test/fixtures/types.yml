@@ -1,0 +1,32 @@
+# Membership types are referenced by hard-coded IDs throughout the app.
+ordinary:
+  id: 1
+  name: Ordinary Member
+
+associate:
+  id: 2
+  name: Associate Member
+
+special:
+  id: 3
+  name: Special Member
+
+honorary:
+  id: 4
+  name: Honorary Member
+
+suspended:
+  id: 5
+  name: Suspended
+
+banned:
+  id: 6
+  name: Banned
+
+awaiting_verification:
+  id: 998
+  name: Awaiting Email Verification
+
+awaiting_payment:
+  id: 999
+  name: Awaiting Payment

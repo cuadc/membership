@@ -15,5 +15,8 @@ development:
   <<: *default
 
 test:
-  adapter: sqlite3
-  database: db/test.sqlite3
+  <<: *default
+  database: membership_test
+<% if ENV["TEST_DATABASE_URL"].present? %>
+  url: <%= ENV["TEST_DATABASE_URL"] %>
+<% end %>
