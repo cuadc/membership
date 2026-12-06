@@ -197,12 +197,12 @@ class Member < ApplicationRecord
       end
     end
   end
-end
 
-def secondary_email_must_not_be_academic
-  if secondary_email.present?
-    if secondary_email.ends_with?(".ac.uk") || secondary_email.ends_with?(".edu")
-      errors.add(:secondary_email, "appears to be an academic email address")
+  def secondary_email_must_not_be_academic
+    if secondary_email.present?
+      if secondary_email.ends_with?(".ac.uk") || secondary_email.ends_with?(".edu")
+        errors.add(:secondary_email, "appears to be an academic email address")
+      end
     end
   end
 end
