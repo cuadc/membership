@@ -10,24 +10,7 @@ class SessionsController < ApplicationController
     auth_hash = request.env["omniauth.auth"]
     user = User.from_omniauth(auth_hash)
     if user.nil?
-      ApplicationMailer.new.mail(
-        to: User.where(sysop: true, active: true).pluck(:email),
-        subject: 'CUADC Membership Login Attempt Denied',
-        body: <<~END
-          Hello,
-
-          This is an automated message from the CUADC Membership System. Please do
-          not reply.
-
-          An unsuccessful login attempt has just been made, the details of which
-          are included below:
-          #{auth_hash}
-
-          Kind regards,
-
-          The CUADC Membership System
-        END
-      ).deliver
+      SessionsMailer.with(auth_hash: auth_hash).login_denied_email.deliver_now
       redirect_to login_url and return
     else
       sesh = Session.from_user_and_request(user, request)

@@ -15,8 +15,6 @@ class SessionsControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "signing in with an unknown Raven account is denied and sysops are notified" do
-    skip "Known bug: SessionsController builds the alert with ApplicationMailer.new.mail, which bypasses " \
-         "ApplicationMailer#log_mail, so EmailDeliveryObserver raises NoMethodError after delivery"
     mock_raven_auth("unknown")
     assert_no_difference -> { Session.count } do
       assert_emails 1 do
@@ -28,6 +26,7 @@ class SessionsControllerTest < ActionDispatch::IntegrationTest
     mail = ActionMailer::Base.deliveries.last
     assert_equal [users(:sysop).email], mail.to
     assert_equal "CUADC Membership Login Attempt Denied", mail.subject
+    assert_equal "SessionsMailer", SentMail.last.mailer_class
   end
 
   test "an inactive user cannot use the system" do
