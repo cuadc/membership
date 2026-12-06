@@ -2,12 +2,14 @@ class IncompleteMailer < ApplicationMailer
   def no_details_email
     @member = params[:member]
     return if @member.no_mail
-    emails = [@member.primary_email.downcase, @member.secondary_email.downcase]
+    emails = [@member.primary_email, @member.secondary_email].compact.map(&:downcase)
     if @member.crsid.present?
-      emails << crsid.downcase + "@cantab.net" unless emails.map { |s| s.ends_with?('@cantab.net') }.include?(true)
-      emails << crsid.downcase + "@cantab.ac.uk" unless emails.map { |s| s.ends_with?('@cantab.ac.uk') }.include?(true)
+      crsid = @member.crsid.downcase
+      emails << "#{crsid}@cantab.net" unless emails.any? { |e| e.ends_with?('@cantab.net') }
+      emails << "#{crsid}@cantab.ac.uk" unless emails.any? { |e| e.ends_with?('@cantab.ac.uk') }
     end
-    emails.compact!.uniq!.reject! { |e| e.starts_with?('unknown-member-email-') && e.ends_with?('@cuadc.org') }
+    emails = emails.uniq.reject { |e| e.starts_with?('unknown-member-email-') && e.ends_with?('@cuadc.org') }
+    return if emails.empty?
     mail(to: emails, from: 'bookkeeping@membership.cuadc.org', subject: 'CUADC Membership Details')
   end
 
