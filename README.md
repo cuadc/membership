@@ -12,7 +12,7 @@ The intention is to keep the project fairly simple and provide nothing more than
 
 ## Development
 
-To get a local development environment set up you'll need to first install Ruby 3.2.2 and then follow the steps below.
+To get a local development environment set up you'll need to first install Ruby 3.2.11 and then follow the steps below.
 
 ```bash
 git clone https://github.com/cuadc/membership.git && cd membership
