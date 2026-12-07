@@ -66,7 +66,7 @@ gem "rails_admin", "~> 3.3"
 gem "rails_admin_history_rollback", "~> 1.0"
 
 # Static page serving
-gem "high_voltage", "~> 4.0"
+gem "high_voltage", "~> 5.0"
 
 # Raven OmniAuth login flow
 gem 'omniauth-rails_csrf_protection', '~> 1.0', '>= 1.0.1'
