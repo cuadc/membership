@@ -1,6 +1,7 @@
 class EmailDeliveryObserver
   def self.delivered_email(message)
-    info = message.instance_variable_get(:@_membership_mail_info)
+    # Fall back gracefully for mail not built by ApplicationMailer so that logging can never break delivery.
+    info = message.instance_variable_get(:@_membership_mail_info) || { mailer_class: 'Unknown', mailer_action: 'unknown' }
     SentMail.create(
       mailer_class: info[:mailer_class],
       mailer_action: info[:mailer_action],
