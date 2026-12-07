@@ -69,7 +69,7 @@ gem "rails_admin_history_rollback", "~> 1.0"
 gem "high_voltage", "~> 4.0"
 
 # Raven OmniAuth login flow
-gem 'omniauth-rails_csrf_protection', '~> 1.0', '>= 1.0.1'
+gem 'omniauth-rails_csrf_protection', '~> 2.0'
 gem "omniauth-ucam-raven", github: "CHTJonas/omniauth-ucam-raven"
 
 # Camdram API wrapper
