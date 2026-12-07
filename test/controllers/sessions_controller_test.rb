@@ -29,6 +29,12 @@ class SessionsControllerTest < ActionDispatch::IntegrationTest
     assert_equal "SessionsMailer", SentMail.last.mailer_class
   end
 
+  test "signing in with a browser records its User-Agent" do
+    mock_raven_auth("sec001")
+    get auth_callback_path(provider: "ucam-raven"), headers: { "User-Agent" => "TestBrowser/1.0" }
+    assert_equal "TestBrowser/1.0", Session.last.user_agent
+  end
+
   test "an inactive user cannot use the system" do
     sign_in_as users(:inactive)
     get members_path

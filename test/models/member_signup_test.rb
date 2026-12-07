@@ -91,6 +91,12 @@ class MemberSignupTest < ActiveSupport::TestCase
     assert_includes member.errors[:primary_email], "does not appear to be an academic email address"
   end
 
+  test "accepts a non-academic secondary email" do
+    member = signup_member(crsid: nil, primary_email: "someone@aru.ac.uk", secondary_email: "someone@gmail.com")
+    member.validate
+    assert_empty member.errors[:secondary_email]
+  end
+
   test "requires the secondary email not to be academic" do
     member = signup_member(crsid: nil, primary_email: "someone@aru.ac.uk", secondary_email: "someone@harvard.edu")
     assert_not member.valid?
