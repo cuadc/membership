@@ -54,7 +54,7 @@ gem "recaptcha", "~> 5.19"
 gem "dotenv-rails", "~> 3.1"
 
 # Remove whitespace from model attributes
-gem "strip_attributes", "~> 1.14"
+gem "strip_attributes", "~> 2.0"
 
 # HTTP security headers
 gem "secure_headers", "~> 6.5"
