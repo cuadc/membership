@@ -277,7 +277,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.1.0)
     public_suffix (7.1.0)
-    puma (6.6.1)
+    puma (7.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -445,7 +445,7 @@ DEPENDENCIES
   omniauth-ucam-raven!
   paper_trail (~> 15.0)
   paper_trail-association_tracking (~> 2.2)
-  puma (~> 6.6)
+  puma (~> 7.2)
   rails (~> 7.2.1)
   rails_admin (~> 3.3)
   rails_admin_history_rollback (~> 1.0)
