@@ -3,7 +3,8 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby "3.2.11"
 
-# Temp JSON fix
+# Active Support 7.2 passes the quirks_mode option to JSON.generate, which
+# json 3 removed. Remove this pin after upgrading Rails.
 gem "json", "~> 2.21"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
@@ -36,8 +37,8 @@ gem "tzinfo-data", platforms: %i[ mingw mswin x64_mingw jruby ]
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
-# Use Sass to process CSS
-gem "sassc-rails"
+# Use Dart Sass to process CSS (needed by rails_admin's Sprockets assets)
+gem "dartsass-sprockets", "~> 3.2"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
@@ -51,9 +52,6 @@ gem "recaptcha", "~> 5.19"
 
 # Static environmental configuration
 gem "dotenv-rails", "~> 3.1"
-
-# Encrypt sensitive model attributes
-gem "attr_encrypted", "~> 4.2"
 
 # Remove whitespace from model attributes
 gem "strip_attributes", "~> 1.14"
@@ -99,7 +97,7 @@ group :development do
   # gem "spring"
 
   # Annotate model files
-  gem "annotate"
+  gem "annotaterb", "~> 4.26"
 end
 
 group :test do
@@ -109,6 +107,5 @@ group :test do
 
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
-  gem "selenium-webdriver"
-  gem "webdrivers"
+  gem "selenium-webdriver", "~> 4.44"
 end
