@@ -371,7 +371,8 @@ GEM
       nokogiri (>= 1.8.1)
       nori (~> 2.7)
       wasabi (>= 5.1.0, < 6)
-    secure_headers (6.7.0)
+    secure_headers (7.3.0)
+      cgi (>= 0.1)
     securerandom (0.4.1)
     selenium-webdriver (4.44.0)
       base64 (~> 0.2)
@@ -451,7 +452,7 @@ DEPENDENCIES
   rails_admin_history_rollback (~> 1.0)
   recaptcha (~> 5.19)
   savon (~> 2.14)
-  secure_headers (~> 6.5)
+  secure_headers (~> 7.3)
   selenium-webdriver (~> 4.44)
   sprockets-rails
   strip_attributes (~> 1.14)
