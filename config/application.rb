@@ -11,7 +11,9 @@ module Membership
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 7.0
 
-    config.autoload_paths << Rails.root.join('lib')
+    # Autoload and eager load lib/, ignoring subdirectories that do not
+    # contain Ruby code to be loaded (e.g. .rake files).
+    config.autoload_lib(ignore: %w[assets tasks])
 
     # Configuration for the application, engines, and railties goes here.
     #
