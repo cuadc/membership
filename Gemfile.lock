@@ -264,7 +264,7 @@ GEM
       logger
       rack (>= 2.2.8)
       rack-protection (>= 2.2.0)
-    omniauth-rails_csrf_protection (1.0.2)
+    omniauth-rails_csrf_protection (2.0.1)
       actionpack (>= 4.2)
       omniauth (~> 2.0)
     paper_trail (15.2.0)
@@ -441,7 +441,7 @@ DEPENDENCIES
   json (~> 2.21)
   minitest (~> 5.27)
   mysql2 (~> 0.5)
-  omniauth-rails_csrf_protection (~> 1.0, >= 1.0.1)
+  omniauth-rails_csrf_protection (~> 2.0)
   omniauth-ucam-raven!
   paper_trail (~> 15.0)
   paper_trail-association_tracking (~> 2.2)
