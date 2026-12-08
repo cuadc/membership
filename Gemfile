@@ -5,7 +5,7 @@ ruby "3.2.11"
 
 # Active Support 7.2 passes the quirks_mode option to JSON.generate, which
 # json 3 removed. Remove this pin after upgrading Rails.
-gem "json", "~> 2.21"
+gem "json", "~> 3.2"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 7.2.1"
