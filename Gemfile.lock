@@ -387,7 +387,7 @@ GEM
       actionpack (>= 6.1)
       activesupport (>= 6.1)
       sprockets (>= 3.0.0)
-    stringio (3.2.0)
+    stringio (3.2.3)
     strip_attributes (1.14.1)
       activemodel (>= 3.0, < 9.0)
     sync (0.5.0)
